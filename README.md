@@ -105,7 +105,12 @@ git pull origin main
 git switch main
 git merge feature: this will merge changes from main to feature branch
 ```
-
+## Git Revert
+```sh
+git log --online
+git revert <commit-id>
+git push
+```
 ## Save changes without commiting
 ```sh
 git stash: Save changes without commiting
