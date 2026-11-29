@@ -17,18 +17,19 @@ docker-compose up -d --build
 
 ## …or create a new repository on the command line
 ```sh
-echo "# springboot-JWT" >> README.md
+…or create a new repository on the command line
+echo "# ArgoCD_Crash_Course" >> README.md
 git init
 git add README.md
 git commit -m "first commit"
 git branch -M main
-git remote add origin https://github.com/kaushleshtripathi/springboot-JWT.git
+git remote add origin https://github.com/kaushleshtripathi/ArgoCD_Crash_Course.git
 git push -u origin main
 ```
 
 ## …or push an existing repository from the command line
 ```sh
-git remote add origin https://github.com/kaushleshtripathi/springboot-JWT.git
+git remote add origin https://github.com/kaushleshtripathi/ArgoCD_Crash_Course.git
 git branch -M main
 git push -u origin main
 ```
